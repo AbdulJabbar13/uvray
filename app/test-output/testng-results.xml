@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-01-08T13:24:29Z" name="Default suite" finished-at="2025-01-08T13:25:26Z" duration-ms="56711">
+    <groups>
+    </groups>
+    <test started-at="2025-01-08T13:24:29Z" name="Default test" finished-at="2025-01-08T13:25:26Z" duration-ms="56711">
+      <class name="DataDriven.Login">
+        <test-method signature="login4(java.lang.String, java.lang.String)[pri:0, instance:DataDriven.Login@5386659f]" started-at="2025-01-08T18:54:29Z" name="login4" data-provider="loginData" finished-at="2025-01-08T18:54:44Z" duration-ms="15100" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login4 -->
+        <test-method signature="login4(java.lang.String, java.lang.String)[pri:0, instance:DataDriven.Login@5386659f]" started-at="2025-01-08T18:54:44Z" name="login4" data-provider="loginData" finished-at="2025-01-08T18:54:58Z" duration-ms="14355" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin321]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login4 -->
+        <test-method signature="login4(java.lang.String, java.lang.String)[pri:0, instance:DataDriven.Login@5386659f]" started-at="2025-01-08T18:54:58Z" name="login4" data-provider="loginData" finished-at="2025-01-08T18:55:11Z" duration-ms="13047" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login4 -->
+        <test-method signature="login4(java.lang.String, java.lang.String)[pri:0, instance:DataDriven.Login@5386659f]" started-at="2025-01-08T18:55:11Z" name="login4" data-provider="loginData" finished-at="2025-01-08T18:55:26Z" duration-ms="14170" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin12]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login4 -->
+      </class> <!-- DataDriven.Login -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
